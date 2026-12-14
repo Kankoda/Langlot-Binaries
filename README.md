@@ -6,32 +6,17 @@
 
 # Langlot Binaries
 
-This repository is used to host release artifacts. Each tag in this repo matches an SDK version in the [main repository][Repository].
+This repository is used to host release artifacts for the [Langlot SDK][Repository]. Each tag in this repo matches an SDK version.
 
 
 ## Website
 
-The [Langlot website][Website] has information about the SDK, a blog with the latest news, pricing info, etc.
-
-
-## Repository
-
-The [Langlot repository][Repository] contains the SDK, as well as a demo app that shows how to use it.
-
-
-## Documentation
-
-The [Langlot documentation][Documentation] has a getting-started guide, articles, code samples, etc.
-
-
-## Binaries
-
-The [Langlot binaries][Binaries] contains the SDK and its releases.
+The [website][Website] has information about the SDK, pricing information, links to online docs and developer resources, etc.
 
 
 ## Contact
 
-Feel free to [reach out to us][Email] at Kankoda if you have any questions about Langlot.
+Feel free to [reach out to us][Email] at Kankoda if you have any questions about this SDK or any of our other products.
 
 
 [Email]: mailto:info@kankoda.com
